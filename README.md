@@ -1,0 +1,46 @@
+# Mini Katalog Uygulaması
+
+Flutter Temel Eğitim Haftası kapsamında geliştirilmiş, yalnızca yerleşik `material.dart` kütüphanesini kullanan minimalist ve modern **Mini Katalog Uygulaması**.
+
+## Proje Özeti
+- **Keşfet / Katalog Ekranı (`HomeScreen`)**: Minimalist başlık, anlık arama çubuğu, demo banner görseli, kategori filtreleri ve `GridView` ile 2 sütunlu ürün kartları.
+- **Ürün Detay Ekranı (`ProductDetailScreen`)**: `Hero` geçiş animasyonu, `Navigator.pushNamed` + `Route Arguments` ile taşınan ürün verisi, teknik özellik kartları ve sabit `"Sepete Ekle"` alt çubuğu.
+- **Sepet Ekranı (`CartScreen`)**: Ürün adet kontrolü, ürün çıkarma, boş sepet görünümü ve sipariş tamamlama simülasyonu.
+- **Veri Modeli (`Product`)**: `fromJson` / `toJson` metotlarıyla JSON simülasyonu (`assets/products.json`).
+
+## Kullanılan Flutter Sürümü
+- Flutter SDK: `[flutter --version çıktısını buraya ekleyiniz]`
+- Paketler: Yalnızca `flutter/material.dart` (ekstra paket kullanılmamıştır).
+
+## Klasör Yapısı
+```text
+lib/
+ ├── main.dart
+ ├── data/
+ │    └── product_repository.dart
+ ├── models/
+ │    └── product.dart
+ ├── screens/
+ │    ├── home_screen.dart
+ │    ├── product_detail_screen.dart
+ │    └── cart_screen.dart
+ └── widgets/
+      ├── product_card.dart
+      └── product_image.dart
+assets/
+ └── products.json
+```
+
+## Çalıştırma Adımları
+```bash
+flutter create .
+flutter pub get
+flutter run
+```
+
+## Ekran Görüntüleri
+> Uygulamayı çalıştırdıktan sonra aldığınız ekran görüntülerini `screenshots/` klasörüne ekleyip aşağıya bağlayabilirsiniz.
+
+- Keşfet / Katalog Ekranı: `screenshots/discover.png`
+- Ürün Detay Ekranı: `screenshots/detail.png`
+- Sepet Ekranı (Dolu / Boş): `screenshots/cart.png`
