@@ -41,9 +41,12 @@ flutter run
 ## Ekran Görüntüleri
 > Uygulamayı çalıştırdıktan sonra aldığınız ekran görüntülerini `screenshots/` klasörüne ekleyip aşağıya bağlayabilirsiniz.
 
-- Keşfet / Katalog Ekranı: <img width="384" height="859" alt="image" src="https://github.com/user-attachments/assets/61680395-5723-4cee-b507-b1f8da068342" />
+- Keşfet / Katalog Ekranı:
+<img width="384" height="859" alt="image" src="https://github.com/user-attachments/assets/61680395-5723-4cee-b507-b1f8da068342" />
 
-- Ürün Detay Ekranı: <img width="390" height="856" alt="image" src="https://github.com/user-attachments/assets/e40c068a-8dec-46ec-ae7c-c73baadd3e9b" />
+- Ürün Detay Ekranı:
+  <img width="390" height="856" alt="image" src="https://github.com/user-attachments/assets/e40c068a-8dec-46ec-ae7c-c73baadd3e9b" />
 
-- Sepet Ekranı (Dolu / Boş): <img width="376" height="844" alt="image" src="https://github.com/user-attachments/assets/9d1f762a-92c6-4989-bc07-77817e5c80ba" />
+- Sepet Ekranı (Dolu / Boş):
+  <img width="376" height="844" alt="image" src="https://github.com/user-attachments/assets/9d1f762a-92c6-4989-bc07-77817e5c80ba" />
 
