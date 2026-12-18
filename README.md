@@ -41,7 +41,7 @@ flutter run
 ## Ekran Görüntüleri
 > Uygulamayı çalıştırdıktan sonra aldığınız ekran görüntülerini `screenshots/` klasörüne ekleyip aşağıya bağlayabilirsiniz.
 
-<<<<<<< HEAD
+
 - Keşfet / Katalog Ekranı: `screenshots/discover.png`
 - Ürün Detay Ekranı: `screenshots/detail.png`
 - Sepet Ekranı (Dolu / Boş): `screenshots/cart.png`
@@ -54,5 +54,5 @@ flutter run
 
 - Sepet Ekranı (Dolu / Boş):
   <img width="376" height="844" alt="image" src="https://github.com/user-attachments/assets/9d1f762a-92c6-4989-bc07-77817e5c80ba" />
->>>>>>> 883e9fd7a8c1640e491dd0a010caa9d65f418d52
+
 
