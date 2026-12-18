@@ -1,4 +1,4 @@
-# Mini Katalog Uygulaması
+﻿# Mini Katalog Uygulaması
 
 Flutter Temel Eğitim Haftası kapsamında geliştirilmiş, yalnızca yerleşik `material.dart` kütüphanesini kullanan minimalist ve modern **Mini Katalog Uygulaması**.
 
@@ -9,7 +9,7 @@ Flutter Temel Eğitim Haftası kapsamında geliştirilmiş, yalnızca yerleşik 
 - **Veri Modeli (`Product`)**: `fromJson` / `toJson` metotlarıyla JSON simülasyonu (`assets/products.json`).
 
 ## Kullanılan Flutter Sürümü
-- Flutter SDK: `[flutter --version çıktısını buraya ekleyiniz]`
+- Flutter SDK: `3.47.9 (channel stable) · Dart 3.13.7`
 - Paketler: Yalnızca `flutter/material.dart` (ekstra paket kullanılmamıştır).
 
 ## Klasör Yapısı
@@ -44,3 +44,4 @@ flutter run
 - Keşfet / Katalog Ekranı: `screenshots/discover.png`
 - Ürün Detay Ekranı: `screenshots/detail.png`
 - Sepet Ekranı (Dolu / Boş): `screenshots/cart.png`
+
